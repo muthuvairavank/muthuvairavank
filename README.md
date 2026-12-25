@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero-particles.svg" alt="Muthu Vairavan K. — Junior UI/UX Designer | Product Designer" width="100%" />
+<img src="./hero-particles.png" alt="Muthu Vairavan K. — Junior UI/UX Designer | Product Designer" width="100%" />
 
 <br />
 
